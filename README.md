@@ -31,3 +31,20 @@ Membre du Groupe :
 10. KAMATHE MUTHIMANI EZRAS
 11. KAMBALE KAWAYA CLOVIS
 12. TABITA NDELEMA DORCAS
+
+F. PHOTOS ET RÉSULTATS DE LA DESCENTE SUR TERRAIN
+Les fichiers photographiques ci-dessous représentent les documents et les éléments recueillis lors de notre descente sur terrain auprès des différents commerçants.
+Ils constituent des preuves de notre travail de terrain et illustrent les informations collectées dans le cadre de la présentation et de la vulgarisation de l'application Goalaxie Live Sale.
+1111.jpeg : Photo des informations relatives au TP.
+22222.jpeg : Photo des éléments complémentaires recueillis sur le terrain.
+
+
+### D. GALERIE PHOTOGRAPHIQUE DE LA DESCENTE SUR TERRAIN
+
+**Photo 1 : Document de présentation du TP**
+
+![Document de présentation](1111.jpeg)
+
+**Photo 2 : Éléments complémentaires recueillis sur le terrain**
+
+![Documents recueillis](22222.jpeg)
